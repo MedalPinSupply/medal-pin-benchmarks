@@ -2,7 +2,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-Machine-readable supply chain dataset, 2D/3D mold tooling economics, and alloy pricing benchmarks compiled by **[MedalPinSupply.com](https://medalpinsupply.com)** (Zhongshan Xiaolan Industrial Zone, Guangdong, China · Geteie Group manufacturing alliance).
+Machine-readable supply chain dataset, 2D/3D mold tooling economics, and alloy pricing benchmarks compiled by **[MedalPinSupply.com](https://medalpinsupply.com)** (Fuzhou, Fujian, China · Geteie Group manufacturing alliance).
 
 ## Quick Links
 - **158-Style Wholesale EXW Price Guide**: https://medalpinsupply.com/wholesale-catalog
