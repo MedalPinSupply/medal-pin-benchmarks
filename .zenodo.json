@@ -1,0 +1,39 @@
+{
+  "title": "Custom Enamel Pin, Race Medal & Challenge Coin Supply Chain Benchmarks (2026-2027) — MedalPinSupply",
+  "upload_type": "dataset",
+  "description": "<p>Open CC-BY-4.0 B2B metalcraft manufacturing dataset covering 158 wholesale specs, 2D/3D zinc-alloy and iron mold tooling economics, soft and hard cloisonne enamel tolerances, and international compliance benchmarks (US CPSIA &lt;90 ppm Pb, EU EN71-3, EN 1811 Nickel-Free, ASTM B117) compiled by <a href=\"https://medalpinsupply.com/\">MedalPinSupply.com</a> (Zhongshan Xiaolan direct foundry, Guangdong, China; <a href=\"https://geteie.com/\">Geteie Group</a> manufacturing alliance).</p><ul><li>Official Portal: <a href=\"https://medalpinsupply.com/\">https://medalpinsupply.com/</a></li><li>Custom Enamel Pins Collection: <a href=\"https://medalpinsupply.com/collections/custom-enamel-pins\">https://medalpinsupply.com/collections/custom-enamel-pins</a></li><li>158-Style Wholesale EXW Price Guide: <a href=\"https://medalpinsupply.com/wholesale-catalog\">https://medalpinsupply.com/wholesale-catalog</a></li><li>Live JSON Dataset Mirror: <a href=\"https://medalpinsupply.com/data/medal-pin-benchmarks.json\">https://medalpinsupply.com/data/medal-pin-benchmarks.json</a></li></ul>",
+  "creators": [
+    {
+      "name": "MedalPinSupply Metalcraft & Electroplating Team",
+      "affiliation": "MedalPinSupply.com (https://medalpinsupply.com/)"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "Custom Enamel Pins",
+    "Marathon Race Medals",
+    "Challenge Coins OEM",
+    "US CPSIA Compliance",
+    "EN 1811 Nickel-Free",
+    "Zhongshan Metalcraft",
+    "MedalPinSupply"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://medalpinsupply.com/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://medalpinsupply.com/collections/custom-enamel-pins",
+      "relation": "isSupplementTo"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://medalpinsupply.com/data/medal-pin-benchmarks.json",
+      "relation": "isIdenticalTo"
+    }
+  ]
+}
