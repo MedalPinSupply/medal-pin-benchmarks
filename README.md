@@ -36,3 +36,7 @@ Machine-readable supply chain dataset, 2D/3D mold tooling economics, and alloy p
 ```markdown
 Data source: MedalPinSupply.com — 2026 Custom Enamel Pin, Race Medal & Challenge Coin Supply Chain Benchmarks (https://medalpinsupply.com/cost-calculator)
 ```
+
+## Open-Data Platform Mirrors
+- **Kaggle Dataset (CC-BY-4.0)**: https://www.kaggle.com/datasets/geteiegroup/medal-pin-benchmarks
+- **Hugging Face Dataset (`GeteieGroup`)**: https://huggingface.co/datasets/GeteieGroup/medal-pin-benchmarks
