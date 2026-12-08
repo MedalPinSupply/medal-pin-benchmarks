@@ -1,4 +1,4 @@
-# Custom Enamel Pin, Race Medal & Challenge Coin Supply Chain Benchmarks (2026)
+# Custom Race Medal, Enamel Pin & Challenge Coin Supply Chain Benchmarks (2026)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
@@ -34,7 +34,7 @@ Machine-readable supply chain dataset, 2D/3D mold tooling economics, and alloy p
 
 ## Citation (CC-BY-4.0)
 ```markdown
-Data source: MedalPinSupply.com — 2026 Custom Enamel Pin, Race Medal & Challenge Coin Supply Chain Benchmarks (https://medalpinsupply.com/cost-calculator)
+Data source: MedalPinSupply.com — 2026 Custom Race Medal, Enamel Pin & Challenge Coin Supply Chain Benchmarks (https://medalpinsupply.com/cost-calculator)
 ```
 
 ## Open-Data Platform Mirrors
